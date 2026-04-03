@@ -1,0 +1,10 @@
+.avatar-model {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px; /* Forme carrée arrondie comme sur l'image */
+    object-fit: cover;
+}
+
+.wide-img {
+    width: 150px;
+}
